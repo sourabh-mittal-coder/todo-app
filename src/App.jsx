@@ -130,7 +130,7 @@ function App() {
   );
 
   return (
-    <div className="container">
+    <div className="custom-container">
       <section
         className="task-panel"
         aria-labelledby="today-heading"

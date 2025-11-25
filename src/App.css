@@ -34,7 +34,7 @@ body {
   border: 0;
 }
 
-.container {
+.custom-container {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   height: 100vh;
